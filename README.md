@@ -25,7 +25,7 @@ A standalone CLI tool for Linux to rename research papers (`.pdf` and `.md`) in 
 ### Option 1: Clone and run `install.sh` (Recommended)
 
 ```bash
-git clone https://github.com/cyrillenguetoum/Rename-papers.git
+git clone https://github.com/cyrilleng/Rename-papers.git
 cd Rename-papers
 ./install.sh
 ```
@@ -48,10 +48,10 @@ export PATH="$HOME/.local/bin:$PATH"
 
 ```bash
 # Using uv
-uv tool install git+https://github.com/cyrillenguetoum/Rename-papers.git
+uv tool install git+https://github.com/cyrilleng/Rename-papers.git
 
 # Or using pipx
-pipx install git+https://github.com/cyrillenguetoum/Rename-papers.git
+pipx install git+https://github.com/cyrilleng/Rename-papers.git
 ```
 
 ## Usage
